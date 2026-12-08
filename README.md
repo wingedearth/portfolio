@@ -15,7 +15,6 @@ A modern, responsive portfolio website built with Next.js, React, and TypeScript
 - 🎯 **TypeScript**: Fully typed for better development experience
 - 🗄️ **Sanity CMS**: Headless CMS for managing multiple portfolios
 - 🔄 **Multi-site Support**: Platform for creating multiple portfolio sites
-- 🔒 **Password Protection**: Optional site-wide password authentication
 - 🎨 **Customizable Fonts**: Configure title, primary, and secondary fonts via Sanity
 - 📏 **Font Size Control**: Adjust title and subtitle sizes in Sanity
 
@@ -199,7 +198,7 @@ With Incremental Static Regeneration (ISR) enabled, your deployed site automatic
 This project is deployed at https://www.jenntran.com (via Heroku).
 
 See [HEROKU_DEPLOYMENT.md](./HEROKU_DEPLOYMENT.md) for detailed Heroku deployment instructions, including:
-- Environment variable configuration (including SITE_PASSWORD for authentication)
+- Environment variable configuration
 - Automatic and manual deployment options
 - Troubleshooting tips
 - Custom domain setup with Cloudflare DNS
